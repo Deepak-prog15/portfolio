@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepak Prabakaran | ECE (ACT) — Hardware, Edge AI &amp; Cloud Systems</title>
+  <meta
+    name="description"
+    content="Portfolio of Deepak Prabakaran — B.E. Electronics & Communication Engineering (Advanced Communication Technology) at Chennai Institute of Technology (2024–2028, CGPA 8.69)."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <canvas id="signal-canvas" aria-hidden="true"></canvas>
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Deepak Prabakaran Home">
+        <span class="brand-badge">DP</span>
+        <span class="brand-text">Deepak Prabakaran</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hardware" class="nav-link">Microcontrollers</a>
+        <a href="#spectrum" class="nav-link">Capabilities</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#achievements" class="nav-link">Awards</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a
+          href="https://github.com/Deepak-prog15"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          title="GitHub Profile"
+          aria-label="GitHub Profile"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/deepak-prabakaran"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="icon-btn"
+          title="LinkedIn Profile"
+          aria-label="LinkedIn Profile"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/>
+          </svg>
+        </a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+          Resume ↗
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#hardware" class="mobile-link">Microcontrollers</a>
+      <a href="#spectrum" class="mobile-link">Capabilities</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#achievements" class="mobile-link">Awards</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <div class="mobile-social">
+        <a href="https://github.com/Deepak-prog15" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">GitHub</a>
+        <a href="https://www.linkedin.com/in/deepak-prabakaran" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">LinkedIn</a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot"></span>
+            <span>CIT • B.E. ECE (ADVANCED COMMUNICATION TECHNOLOGY)</span>
+          </div>
+
+          <h1 class="hero-title">
+            Deepak Prabakaran
+            <span class="gradient-text">FROM SILICON BOARDS TO CLOUD INTELLIGENCE.</span>
+          </h1>
+
+          <p class="hero-desc">
+            ECE undergraduate (2024–2028, CGPA 8.69) building systems that jump seamlessly from physical sensors, RISC-V boards, and Verilog RTL to quantized Edge AI &amp; connected cloud intelligence.
+          </p>
+
+          <div class="pillars-row" id="focus-pillars"></div>
+
+          <div class="hero-cta">
+            <a href="./resume.pdf" download="Deepak_Prabakaran_Resume.pdf" class="btn btn-primary">
+              Download Résumé
+            </a>
+            <a
+              href="https://github.com/Deepak-prog15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              GitHub Profile ↗
+            </a>
+          </div>
+
+          <div class="quick-links-bar">
+            <a href="mailto:deepakprabakaran.act2024@citchennai.net" class="quick-link">
+              <span class="ql-label">EMAIL</span>
+              <span>deepakprabakaran.act2024@citchennai.net</span>
+            </a>
+            <a href="https://github.com/Deepak-prog15" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <span class="ql-label">GITHUB</span>
+              <span>github.com/Deepak-prog15</span>
+            </a>
+            <a href="https://www.linkedin.com/in/deepak-prabakaran" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <span class="ql-label">LINKEDIN</span>
+              <span>in/deepak-prabakaran</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Profile Card -->
+        <aside class="hero-card-wrap reveal">
+          <div class="portrait-card">
+            <div class="portrait-media">
+              <img src="./assets/images/profile.jpg" alt="Deepak Prabakaran" class="portrait-img" />
+              <div class="portrait-badge-top">
+                <span class="pulse-dot"></span>
+                AVAILABLE FOR COLLABORATION
+              </div>
+              <div class="portrait-overlay">
+                <span class="mono-tag">CIT • BATCH 2024–2028</span>
+                <h2>Deepak Prabakaran</h2>
+                <p>CGPA 8.69 • Edge AI, Embedded &amp; VLSI</p>
+              </div>
+            </div>
+            <div class="portrait-footer">
+              <a href="https://github.com/Deepak-prog15" target="_blank" rel="noopener noreferrer" class="mini-pill">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/deepak-prabakaran" target="_blank" rel="noopener noreferrer" class="mini-pill">LinkedIn ↗</a>
+              <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="mini-pill accent">Résumé ↗</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="container">
+        <div class="stats-grid reveal" id="stats-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3D INTERACTIVE PROJECT CAROUSEL -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">3D ROTATION EXHIBITION // ENGINEERED SYSTEMS</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">
+            Drag horizontally, use arrow keys, or switch to Flat Grid. Clicking <strong>Open on GitHub ↗</strong> opens the repository directly.
+          </p>
+        </div>
+
+        <div class="stage-toolbar reveal">
+          <div class="stage-nav">
+            <button class="btn btn-outline btn-sm" id="prev-project" aria-label="Previous Project">← Prev</button>
+            <div class="stage-dots" id="stage-dots"></div>
+            <button class="btn btn-outline btn-sm" id="next-project" aria-label="Next Project">Next →</button>
+          </div>
+          <div class="stage-modes">
+            <button class="btn btn-secondary btn-sm" id="toggle-view-btn">Switch to Flat Grid</button>
+          </div>
+        </div>
+
+        <div class="carousel-wrapper reveal" id="carousel-wrapper">
+          <div class="carousel-stage" id="carousel-stage" tabindex="0" aria-label="3D Project Carousel"></div>
+          <div class="carousel-hint">
+            <span>DRAG HORIZONTALLY TO ROTATE STAGE • USE ARROW KEYS</span>
+            <span class="active-exhibit-label">ACTIVE: <strong id="active-exhibit-name">EdgeSight</strong></span>
+          </div>
+        </div>
+
+        <div class="flat-projects-wrap hidden" id="flat-projects-wrap">
+          <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="edge-ai">Edge AI &amp; Vision</button>
+            <button class="filter-btn" data-filter="embedded">Embedded &amp; IoT</button>
+            <button class="filter-btn" data-filter="vlsi">VLSI &amp; RTL</button>
+          </div>
+          <div class="projects-3d-grid" id="projects-grid"></div>
+        </div>
+
+        <div class="projects-footer reveal">
+          <a
+            href="https://github.com/Deepak-prog15?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline"
+          >
+            Explore All Repositories on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D MICROCONTROLLER & SILICON DECK -->
+    <section id="hardware" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">SILICON &amp; BOARDS // 3D HARDWARE DECK</span>
+          <h2 class="section-title">Microcontrollers &amp; Edge Accelerators</h2>
+          <p class="section-subtitle">
+            Interactive 3D hardware cards for the processors, RISC-V boards, NPUs, and RTL toolchains powering my builds.
+          </p>
+        </div>
+
+        <div class="mcu-3d-grid" id="mcu-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE RF SPECTRUM & CAPABILITIES LAB -->
+    <section id="spectrum" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">CAPABILITIES // INTERACTIVE SPECTRUM MATRIX</span>
+          <h2 class="section-title">Core Engineering Domains</h2>
+          <p class="section-subtitle">
+            Select a frequency band to inspect how I combine communication engineering, embedded hardware, and AI.
+          </p>
+        </div>
+
+        <div class="spectrum-tabs reveal" id="spectrum-tabs"></div>
+
+        <div class="spectrum-panel glass-card reveal">
+          <div class="spectrum-bars" aria-hidden="true" id="spectrum-bars"></div>
+          <div class="spectrum-info">
+            <span class="mono-tag" id="spec-band">BAND 01 // EDGE AI</span>
+            <h3 id="spec-title">Edge AI &amp; Computer Vision</h3>
+            <p class="spec-sub" id="spec-sub"></p>
+            <p class="spec-desc" id="spec-desc"></p>
+            <div class="tech-row" id="spec-tools"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE LOGBOOK -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">EXPERIENCE // HARDWARE &amp; MANUFACTURING</span>
+          <h2 class="section-title">Internships &amp; Research</h2>
+          <p class="section-subtitle">
+            Hands-on VLSI digital design research and industrial SMT electronics manufacturing.
+          </p>
+        </div>
+
+        <div class="exp-grid" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EDUCATION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">ABOUT // ACADEMIC FOUNDATION</span>
+          <h2 class="section-title">Engineering Profile &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-bio reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am an Electronics and Communication Engineering undergraduate at
+              <strong>Chennai Institute of Technology</strong>, specializing in
+              <strong>Advanced Communication Technology</strong> (Batch 2024–2028, CGPA <strong>8.69</strong>).
+            </p>
+            <p>
+              My work bridges hardware and intelligence: designing fault-tolerant Verilog RTL motor controllers at the
+              <strong>CIT VLSI COE</strong>, working across SMT, SPI, and AOI production lines at
+              <strong>Syrma SGS Technology Ltd.</strong>, and deploying quantized YOLOv8 &amp; MobileNetV2 models onto edge accelerators like
+              <strong>Hailo-8</strong> and <strong>VEGA ARIES V2.0 (RISC-V)</strong>.
+            </p>
+            <div class="about-actions">
+              <a href="./resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                View Full Résumé ↗
+              </a>
+              <a href="#contact" class="btn btn-outline btn-sm">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="glass-card edu-card">
+              <span class="card-kicker">EDUCATION</span>
+              <div class="edu-item">
+                <div>
+                  <h4>Chennai Institute of Technology</h4>
+                  <p>B.E. ECE (Advanced Communication Technology)</p>
+                  <span class="muted">2024 – 2028 • Tamil Nadu</span>
+                </div>
+                <div class="edu-score">
+                  <strong>8.69</strong>
+                  <span>CGPA</span>
+                </div>
+              </div>
+              <div class="divider"></div>
+              <div class="edu-item">
+                <div>
+                  <h4>Velammal Bodhi Campus, Kolapakkam</h4>
+                  <p>Higher Secondary School</p>
+                  <span class="muted">2023 – 2024</span>
+                </div>
+                <div class="edu-score">
+                  <strong>91.2%</strong>
+                  <span>Board</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card coding-card">
+              <span class="card-kicker">CODING PLATFORMS</span>
+              <div class="coding-grid" id="coding-stats"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">SKILLS // TECHNICAL STACK</span>
+          <h2 class="section-title">Tools, Languages &amp; Protocols</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">RECOGNITION // HACKATHONS &amp; CREDENTIALS</span>
+          <h2 class="section-title">Awards &amp; Certifications</h2>
+        </div>
+
+        <div class="achievements-grid" id="achievements-grid"></div>
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- HACKATHON & PROJECT GALLERY -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">GALLERY // HACKATHONS &amp; LAB DEMOS</span>
+          <h2 class="section-title">Project &amp; Hackathon Moments</h2>
+          <p class="section-subtitle">
+            Click any photo to inspect full-screen. More hackathon &amp; hardware photos can be dropped into <code>assets/gallery/</code> anytime.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-panel glass-card reveal">
+          <div class="contact-intro">
+            <span class="section-tag">CONNECT // OPEN FOR OPPORTUNITIES</span>
+            <h2 class="section-title">Let’s Build Something Impactful</h2>
+            <p class="section-subtitle">
+              Open to internships, research collaborations, Edge AI / Embedded / VLSI roles, and hackathon teams.
+            </p>
+          </div>
+
+          <div class="contact-links-grid">
+            <a href="mailto:deepakprabakaran.act2024@citchennai.net" class="contact-tile">
+              <span class="tile-label">EMAIL</span>
+              <strong>deepakprabakaran.act2024@citchennai.net</strong>
+              <span class="tile-action">Send Email ↗</span>
+            </a>
+
+            <a href="tel:+919150550215" class="contact-tile">
+              <span class="tile-label">PHONE</span>
+              <strong>+91-9150550215</strong>
+              <span class="tile-action">Call Directly ↗</span>
+            </a>
+
+            <a
+              href="https://github.com/Deepak-prog15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-tile"
+            >
+              <span class="tile-label">GITHUB</span>
+              <strong>github.com/Deepak-prog15</strong>
+              <span class="tile-action">Inspect Code ↗</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/deepak-prabakaran"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-tile"
+            >
+              <span class="tile-label">LINKEDIN</span>
+              <strong>linkedin.com/in/deepak-prabakaran</strong>
+              <span class="tile-action">Connect ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close Preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-caption">
+        <h4 id="lightbox-title"></h4>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Deepak Prabakaran • B.E. ECE (ACT), Chennai Institute of Technology (2024–2028)</p>
+      <div class="footer-links">
+        <a href="https://github.com/Deepak-prog15" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/deepak-prabakaran" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="./resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./data/portfolio-data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
